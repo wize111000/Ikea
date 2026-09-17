@@ -1,0 +1,29 @@
+body { 
+    margin: 0; 
+    height: 100vh; 
+ 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+ 
+    background-color: lightblue; 
+} 
+ 
+button { 
+    width: 250px; 
+    height: 250px; 
+ 
+    border-radius: 50%; 
+    border: none; 
+ 
+    background-color: black; 
+    color: white; 
+ 
+    font-size: 25px;
+    font-family: "Arial Black", sans-serif;
+    text-transform: uppercase;
+} 
+ 
+button:active { 
+    transform: translateY(-10px); 
+}
