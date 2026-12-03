@@ -2,8 +2,8 @@
 
 $index= $_GET["index"];
 $name = $_GET["name"];
-?>
 
+?>
 
 
 
@@ -28,7 +28,11 @@ $name = $_GET["name"];
 </body>
 
 <body>
-    <?php echo "Hej $name, Du har valt index nr $index"; ?>
+    <form method="POST">
+        <input type="text">
+        <input type="Password">
+        <button type="Submit">Logga in</button>
+    </form>
 </body>
 
 </html>
