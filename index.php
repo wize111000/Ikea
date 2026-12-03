@@ -3,6 +3,9 @@
 $Username = $_POST["Username"];
 $Password = $_POST["Password"];
 
+echo $Username;
+echo $Password;
+
 ?>
 
 
