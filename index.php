@@ -2,8 +2,9 @@
 
 phpinfo ();
 
-?>
+echo "Hej!";
 
+?>
 
 
 <!DOCTYPE html>
