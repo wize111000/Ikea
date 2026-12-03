@@ -30,8 +30,8 @@ echo $Password;
 
 <body>
     <form method="POST">
-        <input type="text" name="Username" placeholder?="Username">
-        <input type="Password" name="Password" placeholder?="Password">
+        <input type="text" name="Username" placeholder="Username">
+        <input type="Password" name="Password" placeholder="Password">
         <button type="Submit">Logga in</button>
     </form>
 </body>
