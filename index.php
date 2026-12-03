@@ -1,8 +1,8 @@
 <?php
 
-phpinfo ();
-
 echo "Hej!";
+
+$name= "Wissam";
 
 ?>
 
@@ -26,6 +26,9 @@ echo "Hej!";
 
 </body>
 
-</html>
+<body>
+    <?php echo "Hej $name"; ?>
+</body>
 
+</html>
 
