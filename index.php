@@ -1,10 +1,11 @@
 <?php
 
-echo "Hej!";
-
-$name= "Wissam";
+$index= $_GET["index"];
 
 ?>
+
+
+
 
 
 <!DOCTYPE html>
@@ -27,7 +28,7 @@ $name= "Wissam";
 </body>
 
 <body>
-    <?php echo "Hej $name"; ?>
+    <?php echo "Du har valt index nr $index"; ?>
 </body>
 
 </html>
