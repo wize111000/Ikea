@@ -1,11 +1,6 @@
 <?php
-
-$Username = $_POST["Username"];
-$Password = $_POST["Password"];
-
-echo $Username;
-echo $Password;
-
+$name = "Wissam";
+$age = 26;
 ?>
 
 
@@ -29,11 +24,7 @@ echo $Password;
 </body>
 
 <body>
-    <form method="POST">
-        <input type="text" name="Username" placeholder="Username">
-        <input type="Password" name="Password" placeholder="Password">
-        <button type="Submit">Logga in</button>
-    </form>
+    <h1>Välkomen <?php echo $name;?>.</h1>
 </body>
 
 </html>
