@@ -1,6 +1,18 @@
 <?php
-$name = "Wissam";
-$age = 26;
+
+$inmatat_lösenord = $_GET["password"];
+$rätt_lösenord = "ABC123_";
+if(isset()$_GET["password"])
+{
+    if($inmatat_lösenord == $rätt_lösenord) {
+    echo "Du har loggat in.";
+    } else {
+    echo "Fel lösenord.";
+    }
+} else {
+    echo "Vänligen skriv ditt lösenord";
+}
+
 ?>
 
 
@@ -22,11 +34,12 @@ $age = 26;
     <button class="press-me-btn">PRESS ME</button>
 
 </body>
-
+   
 <body>
     <h1>Välkomen <?php echo $name;?>.</h1>
 </body>
 
 </html>
+
 
 
