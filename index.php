@@ -36,7 +36,7 @@ if(isset()$_GET["password"])
 </body>
    
 <body>
-    <h1>Välkomen <?php echo $name;?>.</h1>
+
 </body>
 
 </html>
