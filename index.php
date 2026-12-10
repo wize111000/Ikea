@@ -1,20 +1,23 @@
 <?php
+session_start();
 
 $inmatat_lösenord = $_GET["password"];
 $rätt_lösenord = "ABC123_";
-if(isset()$_GET["password"])
-{
-    if($inmatat_lösenord == $rätt_lösenord) {
-    echo "Du har loggat in.";
-    } else {
-    echo "Fel lösenord.";
-    }
+
+if(isset($_SESSION["logged_in"])) {
+    echo "Du är inloggad.";
 } else {
-    echo "Vänligen skriv ditt lösenord";
+    if(isset($_GET["password"])) {
+        if($inmatat_lösenord == $rätt_lösenord) {
+            $_SESSION["logged_in"] = true;
+        } else {
+            echo "Fel lösenord.";
+        }
+    } else {
+        echo "Vänligen skriv ditt lösenord.";
+    }
 }
-
 ?>
-
 
 <!DOCTYPE html>
 <html lang="en">
@@ -36,6 +39,7 @@ if(isset()$_GET["password"])
 </body>
    
 <body>
+    
 
 </body>
 
