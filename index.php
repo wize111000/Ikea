@@ -1,24 +1,13 @@
 <?php
-session_start();
+$conn = new mysqli("localhost", "wissam", "ABC123");
 
-$inmatat_lösenord = $_GET["password"];
-$rätt_lösenord = "ABC123_";
+$sql = "INSERT INTO users (username, password)
+VALUES ("test_1", "12345")";
 
-if(isset($_SESSION["logged_in"])) {
-    echo "Du är inloggad.";
-} else {
-    if(isset($_GET["password"])) {
-        if($inmatat_lösenord == $rätt_lösenord) {
-            $_SESSION["logged_in"] = true;
-        } else {
-            echo "Fel lösenord.";
-        }
-    } else {
-        echo "Vänligen skriv ditt lösenord.";
-    }
-}
+$conn->qury($sql);
+
 ?>
-
+    
 <!DOCTYPE html>
 <html lang="en">
 
