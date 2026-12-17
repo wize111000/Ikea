@@ -1,10 +1,13 @@
 <?php
-$conn = new mysqli("localhost", "wissam", "ABC123");
+$conn = new mysqli("localhost", "wissam", "ABC123", "store");
+
+$username = $_POST["username"];
+$password = $_POST["password"];
 
 $sql = "INSERT INTO users (username, password)
-VALUES ("test_1", "12345")";
+VALUES ('username', 'password')";
 
-$conn->qury($sql);
+$conn->query($sql);
 
 ?>
     
@@ -28,8 +31,11 @@ $conn->qury($sql);
 </body>
    
 <body>
-    
-
+    <form action="index.php" method="POST">
+        <input type="text" name="username">
+        <input type="password" name="password">
+        <button>type="submit">REGISTER</button>
+    </form>
 </body>
 
 </html>
