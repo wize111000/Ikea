@@ -5,7 +5,7 @@ $username = $_POST["username"];
 $password = $_POST["password"];
 
 $sql = "INSERT INTO users (username, password)
-VALUES ('username', 'password')";
+VALUES ('$username', '$password')";
 
 $conn->query($sql);
 
@@ -37,7 +37,6 @@ $conn->query($sql);
         <button>type="submit">REGISTER</button>
     </form>
 </body>
-
 </html>
 
 
